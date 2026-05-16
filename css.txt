@@ -1,0 +1,8269 @@
+/* home page */
+
+position: relative;
+width: 1429px;
+height: 4333px;
+
+background: #FFFFFF;
+
+
+/* Group 21 */
+
+position: absolute;
+width: 1839px;
+height: 1265px;
+left: calc(50% - 1839px/2 + 207px);
+top: 0px;
+
+
+
+/* Desktop - 1 */
+
+position: absolute;
+width: 1429px;
+height: 1016px;
+left: 2px;
+top: 0px;
+
+background: linear-gradient(296.22deg, #7592C1 -8.98%, #233D65 89.53%);
+
+
+/* Frame 44 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 319px;
+top: 367px;
+
+
+
+/* icon/sparkle */
+
+position: absolute;
+width: 40px;
+height: 40px;
+left: 329px;
+top: 377px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 5.95%;
+right: 5.96%;
+top: 5.95%;
+bottom: 5.96%;
+
+/* w */
+background: #A2C2F4;
+
+
+/* Frame 14 */
+
+position: absolute;
+width: 233px;
+height: 61px;
+left: 57px;
+top: 739px;
+
+/* w */
+background: #A2C2F4;
+border-radius: 12px;
+
+
+/* Explore services */
+
+position: absolute;
+width: 154px;
+height: 26px;
+left: calc(50% - 154px/2 - 0.5px);
+top: calc(50% - 26px/2 + 0.5px);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #0E1D35;
+
+
+
+/* Frame 45 */
+
+position: absolute;
+width: 233px;
+height: 61px;
+left: 57px;
+top: 739px;
+
+/* w */
+background: #A2C2F4;
+border-radius: 12px;
+
+
+/* Explore services */
+
+position: absolute;
+width: 154px;
+height: 26px;
+left: calc(50% - 154px/2 - 0.5px);
+top: calc(50% - 26px/2 + 0.5px);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #0E1D35;
+
+
+
+/* Frame 15 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 149px;
+height: 61px;
+left: 378px;
+top: 739px;
+
+border: 2px solid #A2C2F4;
+border-radius: 12px;
+
+
+/* contact Us */
+
+position: absolute;
+width: 103px;
+height: 26px;
+left: calc(50% - 103px/2 - 6px);
+top: calc(50% - 26px/2 - 0.5px);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* NAVBAR */
+
+position: absolute;
+width: 1429px;
+height: 80px;
+right: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 12px;
+
+
+/* LOGO */
+
+position: absolute;
+width: 159px;
+height: 87px;
+left: 35px;
+top: -7px;
+
+
+
+/* Frame 41 */
+
+position: absolute;
+width: 183px;
+height: 87px;
+left: -12px;
+top: 0px;
+
+
+
+/* navbar */
+
+position: absolute;
+height: 77px;
+left: 10px;
+right: 10px;
+top: 10px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001.jpg);
+
+
+/* BUTTON */
+
+position: absolute;
+width: 154px;
+height: 64px;
+left: 1222px;
+top: 8px;
+
+
+
+/* BUTTON */
+
+position: absolute;
+width: 134px;
+height: 44px;
+left: 10px;
+top: 10px;
+
+background: #1E88E5;
+border-radius: 12px;
+
+
+/* Get a Quote */
+
+position: absolute;
+width: 114px;
+height: 24px;
+left: 10px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 1440px;
+height: 1302px;
+left: 0px;
+top: 1021px;
+
+background: #D9D9D9;
+
+
+/* Rectangle 11 */
+
+position: absolute;
+width: 1440px;
+height: 1302px;
+left: 0px;
+top: 1021px;
+
+background: #D9D9D9;
+
+
+/* Group 13 */
+
+position: absolute;
+width: 748px;
+height: 785px;
+left: 689px;
+top: 239px;
+
+
+
+/* Frame 8 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 462.69px;
+height: 583.39px;
+left: calc(50% - 462.69px/2 + 220.57px);
+top: 260.78px;
+
+border: 3px dashed #FFFFFF;
+border-radius: 500px 300px;
+transform: matrix(0.8, 0.61, -0.59, 0.81, 0, 0);
+
+
+/* Vector 17 */
+
+position: absolute;
+width: 569.65px;
+height: 618.09px;
+left: 689px;
+top: 239px;
+
+transform: matrix(0.93, 0.36, -0.35, 0.94, 0, 0);
+
+
+/* Group 12 */
+
+position: absolute;
+width: 459.74px;
+height: 587.05px;
+left: 817.96px;
+top: 279.84px;
+
+
+
+/* Frame 8 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 459.74px;
+height: 587.05px;
+left: calc(50% - 459.74px/2 + 333.33px);
+top: 279.84px;
+
+border: 3px solid #FFFFFF;
+border-radius: 500px 500px 0px 0px;
+
+
+/* Frame 10 */
+
+position: absolute;
+width: 30px;
+height: 9px;
+left: 54px;
+top: 604px;
+
+background: #56719E;
+
+
+/* Frame 10 */
+
+position: absolute;
+width: 18px;
+height: 7px;
+left: 481px;
+top: 470px;
+
+background: #7592C1;
+transform: rotate(-90deg);
+
+
+/* Frame 11 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: -18px;
+top: 274px;
+
+
+
+/* Frame 12 */
+
+position: absolute;
+width: 8.59px;
+height: 18px;
+left: 21px;
+top: 20px;
+
+background: #5D79A6;
+
+
+/* Frame 13 */
+
+position: absolute;
+width: 8.59px;
+height: 15px;
+left: 3px;
+top: 560px;
+
+background: #516D99;
+
+
+/* Frame 9 */
+
+position: absolute;
+width: 16.85px;
+height: 7.62px;
+left: 883.63px;
+top: 866.89px;
+
+background: #56719E;
+
+
+/* Frame 9 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 462.69px;
+height: 583.39px;
+left: calc(50% - 462.69px/2 + 220.57px);
+top: 260.78px;
+
+border-radius: 500px 300px;
+transform: matrix(0.8, 0.61, -0.59, 0.81, 0, 0);
+
+
+/* 6d173a109595219 1 */
+
+position: absolute;
+width: 457px;
+height: 586px;
+left: 819px;
+top: calc(50% - 586px/2 - 1528.5px);
+
+background: url(6d173a109595219.jpg);
+border-radius: 500px 500px 0px 0px;
+
+
+/* Frame 19 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 40px;
+
+position: absolute;
+width: 570px;
+height: 24px;
+left: 511px;
+top: 28px;
+
+
+
+/* Home */
+
+width: 56px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* About us */
+
+width: 85px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Services */
+
+width: 82px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* products */
+
+width: 84px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Contact us */
+
+width: 103px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Comprehensive Glass Decoration Solutions */
+
+position: absolute;
+width: 556px;
+height: 474px;
+left: 53px;
+top: 173px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 64px;
+line-height: 88px;
+
+/* f */
+color: #FFFFFF;
+
+
+
+/* Transforming Glass Into Premium Brand Experiences */
+
+position: absolute;
+width: 1504px;
+height: 88px;
+left: 337px;
+top: 1177px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 64px;
+line-height: 88px;
+/* identical to box height */
+
+/* f */
+color: #FFFFFF;
+
+
+
+/* We offer a complete range of glass decoration service tailored to meet diverse industry needs with precision and creativity */
+
+position: absolute;
+width: 446px;
+height: 124px;
+left: 62px;
+top: 478px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+
+/* Frame 46 */
+
+position: absolute;
+width: 233px;
+height: 61px;
+left: 964px;
+top: 1827px;
+
+/* w */
+background: #A2C2F4;
+border-radius: 12px;
+
+
+/* Know More */
+
+position: absolute;
+width: 120px;
+height: 29px;
+left: calc(50% - 120px/2 + 0.5px);
+top: calc(50% - 29px/2);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 29px;
+/* identical to box height */
+
+color: #0E1D35;
+
+
+
+/* Desktop - 2 */
+
+position: absolute;
+width: 1440px;
+height: 1024px;
+left: calc(50% - 1440px/2 - 0.5px);
+top: 2324px;
+
+background: #FFFFFF;
+
+
+/* Rectangle 3 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 58px;
+top: 196px;
+
+background: #A2C2F4;
+border-radius: 20px;
+
+
+/* Rectangle 5 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 776px;
+top: 196px;
+
+background: #A2C2F4;
+border-radius: 20px;
+
+
+/* Rectangle 4 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 58px;
+top: 656px;
+
+background: #A2C2F4;
+border-radius: 20px;
+
+
+/* Rectangle 6 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 776px;
+top: 656px;
+
+background: #A2C2F4;
+border-radius: 20px;
+
+
+/* image 2 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: calc(50% - 80px/2 + 106px);
+top: 206px;
+
+background: url(image.png);
+
+
+/* stamp (1) 1 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 68px;
+top: 666px;
+
+background: url(stamp (1).png);
+
+
+/* vases 1 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 786px;
+top: 666px;
+
+background: url(vases.png);
+
+
+/* 01 */
+
+position: absolute;
+width: 20px;
+height: 26px;
+left: 244px;
+top: 128px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #666666;
+
+
+
+/* 03 */
+
+position: absolute;
+width: 26px;
+height: 26px;
+left: 957px;
+top: 121px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #666666;
+
+
+
+/* 02 */
+
+position: absolute;
+width: 25px;
+height: 26px;
+left: 244px;
+top: 588px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #666666;
+
+
+
+/* 04 */
+
+position: absolute;
+width: 26px;
+height: 26px;
+left: 957px;
+top: 588px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #666666;
+
+
+
+/* Glass Coating */
+
+position: absolute;
+width: 217px;
+height: 42px;
+left: 238px;
+top: 170px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #11356C;
+
+
+
+/* Screen Printing */
+
+position: absolute;
+width: 241px;
+height: 42px;
+left: 957px;
+top: 170px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #11356C;
+
+
+
+/* Decal Aapplicatiom */
+
+position: absolute;
+width: 307px;
+height: 42px;
+left: 943px;
+top: 630px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #11356C;
+
+
+
+/* Hot Stamp Printing */
+
+position: absolute;
+width: 297px;
+height: 42px;
+left: 238px;
+top: 630px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #11356C;
+
+
+
+/* Frame 53 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+position: absolute;
+width: 448px;
+height: 268px;
+left: 244px;
+top: 228px;
+
+
+
+/* We provide high-quality coating solutions that enhance the appearance, texture, and durability of glass bottles and containers. Available in various finishes such as matte, glossy, frosted, and custom colors. */
+
+width: 448px;
+height: 248px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #666666;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Our screen printing service ensures sharp, durable, and precise designs on glass surfaces. Ideal for logos, branding, and product information with long-lasting results. */
+
+position: absolute;
+width: 448px;
+height: 234px;
+left: 966px;
+top: 222px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #666666;
+
+
+
+/* We offer premium hot stamping services to give your products a luxurious metallic finish. Including gold, silver, and other foil effects. */
+
+position: absolute;
+width: 454px;
+height: 285px;
+left: 238px;
+top: 682px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #666666;
+
+
+
+/* Our decal solutions allow for detailed and multi-color designs. Providing flexibility and creativity for complex artwork on glass and ceramic surfaces. */
+
+position: absolute;
+width: 448px;
+height: 206px;
+left: 947px;
+top: 682px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #666666;
+
+
+
+/* Our Services */
+
+position: absolute;
+width: 374px;
+height: 66px;
+left: calc(50% - 374px/2 - 15px);
+top: 0px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 48px;
+line-height: 66px;
+/* identical to box height */
+
+color: #11356C;
+
+
+
+/* icon/sparkle */
+
+position: absolute;
+width: 42px;
+height: 34px;
+left: 824px;
+top: 16px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 5.95%;
+right: 5.96%;
+top: 5.95%;
+bottom: 5.96%;
+
+background: #11356C;
+
+
+/* 501323cb-7b53-4db9-9dd7-3ec3191bbc56 1 */
+
+position: absolute;
+width: 948px;
+height: 685px;
+left: -26px;
+top: 1400px;
+
+background: url(501323cb-7b53-4db9-9dd7-3ec3191bbc56.png);
+border-radius: 0px 104px 104px 0px;
+
+
+/* ABOUT OUR COMPANY */
+
+position: absolute;
+width: 215px;
+height: 26px;
+left: 59px;
+top: 1130px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #123770;
+
+
+
+/* Transforming Glass Into premium Impression */
+
+position: absolute;
+width: 985px;
+height: 176px;
+left: 59px;
+top: 1177px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 64px;
+line-height: 88px;
+
+color: #11356C;
+
+
+
+/* image 3 */
+
+position: absolute;
+width: 512px;
+height: 512px;
+left: 147px;
+top: 2268px;
+
+
+
+/* Rectangle 7 */
+
+position: absolute;
+width: 1435px;
+height: 1024px;
+left: -6px;
+top: 3348px;
+
+background: linear-gradient(90deg, #0B2A5B 0%, #4E79C9 100%);
+
+
+/* Why Choose Us */
+
+position: absolute;
+width: 242px;
+height: 42px;
+left: calc(50% - 242px/2 + 0.5px);
+top: 3369px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* icon/sparkle */
+
+position: absolute;
+width: 42px;
+height: 34px;
+left: 695px;
+top: 3411px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 5.95%;
+right: 5.96%;
+top: 5.95%;
+bottom: 5.96%;
+
+background: #FFFFFF;
+
+
+/* Line 7 */
+
+position: absolute;
+width: 64px;
+height: 0px;
+left: 735px;
+top: 3428px;
+
+border: 1px solid #FFFFFF;
+
+
+/* Line 8 */
+
+position: absolute;
+width: 65px;
+height: 0px;
+left: 633px;
+top: 3428px;
+
+border: 1px solid #FFFFFF;
+transform: rotate(180deg);
+
+
+/* Line 9 */
+
+position: absolute;
+width: 182.01px;
+height: 0px;
+left: 236px;
+top: 3477px;
+
+border: 1px solid #FFFFFF;
+transform: rotate(90.63deg);
+
+
+/* Line 10 */
+
+position: absolute;
+width: 182.01px;
+height: 0px;
+left: 528px;
+top: 3477px;
+
+border: 1px solid #FFFFFF;
+transform: rotate(90.63deg);
+
+
+/* Line 11 */
+
+position: absolute;
+width: 182.01px;
+height: 0px;
+left: 841px;
+top: 3477px;
+
+border: 1px solid #FFFFFF;
+transform: rotate(90.63deg);
+
+
+/* Line 12 */
+
+position: absolute;
+width: 182.01px;
+height: 0px;
+left: 1150px;
+top: 3477px;
+
+border: 1px solid #FFFFFF;
+transform: rotate(90.63deg);
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 87px;
+top: 3477px;
+
+background: #FFFFFF;
+
+
+/* Ellipse 2 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 343px;
+top: 3477px;
+
+background: #FFFFFF;
+
+
+/* Ellipse 3 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 645px;
+top: 3477px;
+
+background: #FFFFFF;
+
+
+/* Ellipse 4 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 966px;
+top: 3477px;
+
+background: #FFFFFF;
+
+
+/* Ellipse 5 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 1258px;
+top: 3477px;
+
+background: #FFFFFF;
+
+
+/* security 1 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: 102px;
+top: 3492px;
+
+background: url(security.png);
+
+
+/* settings (2) 1 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: 358px;
+top: 3492px;
+
+background: url(settings (2).png);
+
+
+/* wall-clock 1 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: 981px;
+top: 3492px;
+
+background: url(wall-clock.png);
+
+
+/* sliders 1 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: 660px;
+top: 3492px;
+
+background: url(sliders.png);
+
+
+/* 3d-cube (1) 1 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: 1271px;
+top: 3492px;
+
+background: url(3d-cube (1).png);
+
+
+/* High-quality finishing and durability */
+
+position: absolute;
+width: 152px;
+height: 99px;
+left: 51px;
+top: 3593px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 33px;
+
+color: #FFFFFF;
+
+
+
+/* Advanced machinery and skilled workforce */
+
+position: absolute;
+width: 187px;
+height: 99px;
+left: 304px;
+top: 3593px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 33px;
+
+color: #FFFFFF;
+
+
+
+/* Customization as per client requirements */
+
+position: absolute;
+width: 168px;
+height: 99px;
+left: 614px;
+top: 3593px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 33px;
+
+color: #FFFFFF;
+
+
+
+/* Timely delivery and professional service */
+
+position: absolute;
+width: 191px;
+height: 99px;
+left: 925px;
+top: 3593px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 33px;
+
+color: #FFFFFF;
+
+
+
+/* Experience across multiple product categories */
+
+position: absolute;
+width: 209px;
+height: 99px;
+left: 1211px;
+top: 3593px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 33px;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 8 */
+
+position: absolute;
+width: 1430px;
+height: 204px;
+left: 0px;
+top: 3777px;
+
+background: #FFFFFF;
+
+
+/* Let's Create Something Exceptional */
+
+position: absolute;
+width: 564px;
+height: 47px;
+left: 22px;
+top: 3799px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 34px;
+line-height: 47px;
+/* identical to box height */
+letter-spacing: 0.03em;
+
+color: #0B2A5B;
+
+
+
+/* Partner with us for innovative glass decoration services that elevate your brand and leave a lasting impression. */
+
+position: absolute;
+width: 441px;
+height: 44px;
+left: 22px;
+top: 3866px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+letter-spacing: 0.03em;
+
+color: #666666;
+
+
+
+/* Rectangle 9 */
+
+position: absolute;
+width: 180px;
+height: 50px;
+left: 767px;
+top: 3863px;
+
+background: #516D99;
+border-radius: 8px;
+
+
+/* Rectangle 10 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 180px;
+height: 50px;
+left: 1064px;
+top: 3863px;
+
+background: #F5F7FB;
+border: 1px solid #11356C;
+border-radius: 8px;
+
+
+/* Contact us */
+
+position: absolute;
+width: 99px;
+height: 27px;
+left: calc(50% - 99px/2 + 435px);
+top: 3874px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 27px;
+letter-spacing: 0.03em;
+
+color: #11356C;
+
+
+
+/* Explore Services */
+
+position: absolute;
+width: 157px;
+height: 27px;
+left: calc(50% - 157px/2 + 146px);
+top: 3874px;
+
+font-family: 'DM Serif Display';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 27px;
+letter-spacing: 0.03em;
+
+color: #FFFFFF;
+
+
+
+/* mission */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 822px;
+top: 1806px;
+
+
+
+/* Layer_2 */
+
+position: absolute;
+left: 12.5%;
+right: 4.17%;
+top: 4.17%;
+bottom: 12.5%;
+
+background: #595BD4;
+
+
+/* . */
+
+position: absolute;
+width: 485px;
+height: 237px;
+left: 944px;
+top: 1484px;
+
+background: #FFFFFF;
+
+
+/* Shayona Glass Decor pvt.Ltd. is a specialized glass decoration company committed to enhancing the visual appeal and branding of glass products. with advanced technology and skilled craftsmanship, we deliver international quality solutions for global brands. */
+
+position: absolute;
+width: 465px;
+height: 217px;
+left: 20px;
+top: 10px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+text-transform: capitalize;
+
+color: #666666;
+
+
+
+/* image 1 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 67px;
+top: calc(50% - 80px/2 + 403.5px);
+
+background: url(image.png);
+
+
+/* Frame 65 */
+
+position: absolute;
+width: 1419px;
+height: 352px;
+left: 10px;
+top: 3981px;
+
+background: #031B44;
+
+
+/* SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom 1 */
+
+position: absolute;
+width: 238px;
+height: 122.55px;
+left: calc(50% - 238px/2 - 587.5px);
+top: 76px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom.png);
+
+
+/* Rectangle 12 */
+
+position: absolute;
+width: 1429px;
+height: 40px;
+left: 0px;
+top: 315px;
+
+
+
+/* copyright© 2026. All Rights Reserved */
+
+position: absolute;
+width: 289px;
+left: 16px;
+top: 315px;
+bottom: 21px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* Social: */
+
+position: absolute;
+width: 53px;
+height: 17px;
+left: 16px;
+top: 220px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 14.6346px;
+line-height: 17px;
+font-variant: all-small-caps;
+
+color: #FFFFFF;
+
+
+
+/* akar-icons:facebook-fill */
+
+position: absolute;
+width: 24px;
+height: 24px;
+right: 1319px;
+top: 218px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 7.54%;
+right: 90.71%;
+top: 61.65%;
+bottom: 31.31%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 9.8%;
+right: 88.51%;
+top: 61.93%;
+bottom: 31.25%;
+
+background: #FFFFFF;
+
+
+/* Company */
+
+position: absolute;
+width: 123px;
+height: 31px;
+left: 538px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+
+color: #FFFFFF;
+
+
+
+/* Services */
+
+position: absolute;
+width: 86px;
+height: 30px;
+left: 755px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Contact */
+
+position: absolute;
+width: 83px;
+height: 30px;
+left: 1043px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* About Us Industries Contact Us */
+
+position: absolute;
+width: 129px;
+height: 137px;
+left: calc(50% - 129px/2 - 118px);
+top: calc(50% - 137px/2 - 14.5px);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Glass Coating Screen Printing Hot Stamp Printing Decal Application */
+
+position: absolute;
+width: 154px;
+height: 168px;
+left: calc(50% - 154px/2 + 117.5px);
+top: calc(50% - 168px/2);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* info@shayonaglass.com +91 98765 43210 Gujarat, India */
+
+position: absolute;
+width: 198px;
+height: 120px;
+left: 1051px;
+top: 100px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 29.58%;
+bottom: 65.35%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 42.82%;
+bottom: 52.11%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+height: 8px;
+left: 71.94%;
+right: 27.5%;
+top: calc(50% - 8px/2 + 32px);
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 56.9%;
+bottom: 38.03%;
+
+background: #FFFFFF;
+
+
+/* Line 13 */
+
+position: absolute;
+width: 1426px;
+height: 2px;
+left: -7px;
+top: 303px;
+
+border: 1px solid #4E79C9;
+transform: rotate(-0.08deg);
+
+/* about page */
+
+position: relative;
+width: 1440px;
+height: 3043px;
+overflow: scroll;
+
+background: #FFFFFF;
+
+
+/* Rectangle 13 */
+
+position: absolute;
+width: 1440px;
+height: 417px;
+left: 0px;
+top: 96px;
+
+/* bg
+
+a
+*/
+background: linear-gradient(180deg, #0B2A5B 0%, #4E79C9 100%);
+
+
+/* Frame 46 */
+
+position: absolute;
+width: 233px;
+height: 61px;
+left: 82px;
+top: 400px;
+
+background: #1E88E5;
+border-radius: 12px;
+
+
+/* Know More */
+
+position: absolute;
+width: 120px;
+height: 29px;
+left: calc(50% - 120px/2 + 0.5px);
+top: calc(50% - 29px/2);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 29px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* about us */
+
+position: absolute;
+width: 310px;
+height: 108px;
+left: 70px;
+top: 113px;
+
+
+
+/* ABOUT US */
+
+position: absolute;
+width: 267px;
+height: 70px;
+left: 10px;
+top: 10px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 54px;
+line-height: 70px;
+
+color: #FFFFFF;
+
+
+
+/* Line 30 */
+
+position: absolute;
+width: 79.89px;
+height: 3.8px;
+left: 10px;
+top: 72px;
+
+border: 2px solid #FFFFFF;
+transform: rotate(2.73deg);
+
+
+/* Shyona Glass Decor Pvt.Ltd is a specialized glass decoration company focused on enhancing the visual appeal branding of glass products. */
+
+position: absolute;
+width: 481px;
+height: 195px;
+left: 82px;
+top: 235px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 15 */
+
+position: absolute;
+width: 600px;
+height: 513px;
+left: calc(50% - 600px/2 - 340px);
+top: 626px;
+
+background: url(Media (2).jpg);
+box-shadow: 0px 4px 21.7px rgba(0, 0, 0, 0.25);
+border-radius: 24px;
+
+
+/* ABOUT COMPANY */
+
+position: absolute;
+width: 291px;
+height: 44px;
+left: calc(50% - 291px/2 + 157.5px);
+top: 626px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 34px;
+line-height: 44px;
+
+color: #11356C;
+
+
+
+/* Shayona Glass Decor Pvt. Ltd. is a specialized glass decoration company focused on enhancing the visual appeal and branding of glass products. We provide high-quality surface treatments and printing solutions for a wide range of products including perfume bottles, candle jars, ceramic mugs, liquor bottles, and other glass containers. With a strong commitment to precision, creativity, and durability, we help brands transform ordinary glass packaging into premium, eye-catching products. Our advanced techniques and skilled craftsmanship ensure that every product meets international quality standards. */
+
+position: absolute;
+width: 672px;
+height: 473px;
+left: 732px;
+top: 725px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #666666;
+
+
+
+/* Media (1)-Photoroom 1 */
+
+position: absolute;
+width: 631px;
+height: 505px;
+left: 786px;
+top: 70px;
+
+background: url(Media (1)-Photoroom.png);
+box-shadow: 0px 4px 2.5px -12px rgba(0, 0, 0, 0.25);
+
+
+/* Frame 77 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 1460px;
+height: 450px;
+left: -10px;
+top: 1770px;
+
+
+
+/* Rectangle 17 */
+
+width: 1440px;
+height: 430px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* WHY BRANDS TRUST SHAYONA? */
+
+position: absolute;
+width: 519px;
+height: 44px;
+left: calc(50% - 519px/2 + 0.5px);
+top: 1791px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 34px;
+line-height: 44px;
+
+color: #11356C;
+
+
+
+/* Line 14 */
+
+position: absolute;
+width: 1442px;
+height: 0px;
+left: 2px;
+top: 1860px;
+
+border: 1px solid #999999;
+transform: rotate(0.08deg);
+
+
+/* Line 15 */
+
+position: absolute;
+width: 1442px;
+height: 0px;
+left: 0px;
+top: 2210px;
+
+border: 1px solid #999999;
+transform: rotate(0.08deg);
+
+
+/* Reliable Service managment */
+
+position: absolute;
+width: 333px;
+height: 31px;
+left: calc(50% - 333px/2 + 197.5px);
+top: 1979px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #11356C;
+
+
+
+/* Multi-Category Expertise */
+
+position: absolute;
+width: 280px;
+height: 31px;
+left: calc(50% - 280px/2 + 527px);
+top: 1979px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #11356C;
+
+
+
+/* Premium Quality Finishing */
+
+position: absolute;
+width: 294px;
+height: 31px;
+left: calc(50% - 294px/2 - 528px);
+top: 1979px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #11356C;
+
+
+
+/* Customized Design Solutions */
+
+position: absolute;
+height: 31px;
+left: 392px;
+right: 712px;
+top: 1979px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #11356C;
+
+
+
+/* Frame 22 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 84px;
+
+position: absolute;
+width: 1342px;
+height: 296px;
+left: 45px;
+top: 1914px;
+
+
+
+/* Frame 75 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 303px;
+
+width: 1132.63px;
+height: 50px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* security 2 */
+
+width: 50px;
+height: 50px;
+
+background: url(security.png);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* development 1 */
+
+width: 50px;
+height: 50px;
+
+background: url(development.png);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* express-delivery 1 */
+
+width: 50px;
+height: 50px;
+
+background: url(express-delivery.png);
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* badge 3 */
+
+width: 50px;
+height: 50px;
+
+background: url(badge.png);
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 76 */
+
+width: 1342px;
+height: 162px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* We specialize in delivering high-end glass decoration solutions with flawless finishing, long-lasting durability, and attention to every small design detail that enhances the overall product appearance. */
+
+position: absolute;
+width: 300px;
+height: 100px;
+left: 0px;
+top: 0px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 20px;
+
+color: #666666;
+
+
+
+/* We understand that every brand has a unique identity. That’s why we provide fully customized decoration, coating, and printing solutions tailored to specific packaging styles and branding requirements. */
+
+position: absolute;
+width: 242px;
+height: 162px;
+left: 361px;
+top: 0px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 20px;
+
+color: #666666;
+
+
+
+/* We value our clients’ time and maintain a streamlined workflow to ensure projects are completed within committed deadlines. Our team provides professional support, transparent communication, and reliable service throughout the process. */
+
+position: absolute;
+width: 322px;
+height: 135px;
+left: 696px;
+top: 0px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 20px;
+
+color: #666666;
+
+
+
+/* Our expertise extends across perfume packaging, liquor bottles, candle jars, ceramic m--ugs, cosmetic containers, luxury gift packaging, and other premium glass product categories. */
+
+position: absolute;
+width: 261px;
+height: 118px;
+left: 1074px;
+top: -3px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 20px;
+
+color: #666666;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 185px;
+height: 172px;
+left: 779px;
+top: 2232px;
+
+background: linear-gradient(174.44deg, #1E40AF 4.46%, #7DD3FC 96.45%);
+box-shadow: 0px 4px 5.7px rgba(0, 0, 0, 0.25);
+
+
+/* Ellipse 2 */
+
+position: absolute;
+width: 185px;
+height: 185px;
+left: 1166px;
+top: 2434px;
+
+background: linear-gradient(180deg, #6EA8FF 0%, #0D47D9 94.59%);
+box-shadow: 0px 4px 5.7px rgba(0, 0, 0, 0.25);
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 341px;
+height: 424px;
+left: 896px;
+top: 2225px;
+
+background: #FFFFFF;
+border: 1px solid rgba(239, 239, 239, 0.56);
+box-shadow: 0px 0px 24.9px -6px rgba(180, 170, 170, 0.33);
+border-radius: 90px 90px 0px 0px;
+
+
+/* NAVBAR */
+
+position: absolute;
+width: 1440px;
+height: 96px;
+right: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 12px;
+
+
+/* LOGO */
+
+position: absolute;
+width: 180px;
+height: 50px;
+left: 40px;
+top: 16px;
+
+
+
+/* Frame 41 */
+
+position: absolute;
+width: 158px;
+height: 70px;
+left: 0px;
+top: 0px;
+
+
+
+/* BUTTON */
+
+position: absolute;
+width: 154px;
+height: 64px;
+left: 1177px;
+top: 32px;
+
+
+
+/* BUTTON */
+
+position: absolute;
+width: 134px;
+height: 44px;
+left: 10px;
+top: 10px;
+
+background: #1E88E5;
+border-radius: 12px;
+
+
+/* Get a Quote */
+
+position: absolute;
+width: 114px;
+height: 24px;
+left: 10px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Frame 69 */
+
+position: absolute;
+width: 1282px;
+height: 500px;
+left: calc(50% - 1282px/2 - 18px);
+top: 1265px;
+
+/* bg
+
+a
+*/
+background: linear-gradient(180deg, #0B2A5B 0%, #4E79C9 100%);
+border-radius: 24px;
+
+
+/* Ellipse 6 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: calc(50% - 100px/2 - 541px);
+top: 111px;
+
+background: #1E88E5;
+
+
+/* Ellipse 7 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: calc(50% - 100px/2 + 82px);
+top: 111px;
+
+background: #1E88E5;
+
+
+/* visions 1 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: calc(50% - 50px/2 - 541px);
+top: 136px;
+
+background: url(visions.png);
+
+
+/* OUR VISION */
+
+position: absolute;
+width: 183px;
+height: 42px;
+left: 192px;
+top: 34px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* OUR MISSION */
+
+position: absolute;
+width: 208px;
+height: 42px;
+left: 798px;
+top: 34px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* To become a leading global provider of innovative glass decoration solutions, known for quality, creativity, and customer satisfaction. We aim to help brands elevate their product packaging through unique and high-end glass finishing techniques. */
+
+position: absolute;
+width: 421px;
+height: 278px;
+left: 165px;
+top: 122px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+
+/* target (1) 1 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: calc(50% - 50px/2 + 82px);
+top: 136px;
+
+background: url(target (1).png);
+
+
+/* To deliver superior quality coating and printing solutions on glass surfaces To continuously innovate with new decoration techniques and technologies To build long-term relationships with clients by ensuring reliability and excellence To support brands in creating visually impactful and premium packaging */
+
+position: absolute;
+width: 484px;
+height: 317px;
+left: calc(50% - 484px/2 + 372px);
+top: 122px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+
+/* navbar */
+
+position: absolute;
+width: 182px;
+height: 87px;
+left: calc(50% - 182px/2 - 585px);
+top: -1261px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001.jpg);
+
+
+/* Frame 20 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 40px;
+
+position: absolute;
+width: 570px;
+height: 24px;
+left: 451px;
+top: 52px;
+
+
+
+/* Home */
+
+width: 56px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* About us */
+
+width: 85px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Services */
+
+width: 82px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* products */
+
+width: 84px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Contact us */
+
+width: 103px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* image 4 */
+
+position: absolute;
+width: 410px;
+height: 410px;
+left: 872px;
+top: 2260px;
+
+background: url(image.png);
+
+
+/* OUR FOUNDER */
+
+position: absolute;
+width: 789px;
+height: 26px;
+left: 27px;
+top: 2244px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #1E88E5;
+
+
+
+/* Mr. Shreyash Dinesh patel */
+
+position: absolute;
+width: 789px;
+height: 44px;
+left: 27px;
+top: 2292px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 34px;
+line-height: 44px;
+
+color: #11356C;
+
+
+
+/* Founder & Managing Director */
+
+position: absolute;
+width: 789px;
+height: 26px;
+left: 27px;
+top: 2358px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #1E88E5;
+
+
+
+/* With a vision to redefine the glass decoration industry, Mr. Shreyans Dinesh Patel established Shayona Glass Decor Pvt. Ltd. His leadership, innovation, and commitment to excellence continue to drive the company’s growth and success. */
+
+position: absolute;
+width: 789px;
+height: 136px;
+left: 27px;
+top: 2406px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+
+color: #666666;
+
+
+
+/* Media-Photoroom 1 */
+
+position: absolute;
+width: 392px;
+height: 261px;
+left: -35px;
+top: 2418px;
+
+background: url(Media-Photoroom.png);
+
+
+/* Frame 65 */
+
+position: absolute;
+width: 1440px;
+height: 352px;
+left: 0px;
+top: 2691px;
+
+background: #031B44;
+
+
+/* SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom 1 */
+
+position: absolute;
+width: 238px;
+height: 122.55px;
+left: calc(50% - 238px/2 - 588px);
+top: 76px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom.png);
+
+
+/* Rectangle 12 */
+
+position: absolute;
+width: 1429px;
+height: 40px;
+left: 0px;
+top: 315px;
+
+
+
+/* copyright© 2026. All Rights Reserved */
+
+position: absolute;
+width: 289px;
+left: 16px;
+top: 315px;
+bottom: 21px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* Social: */
+
+position: absolute;
+width: 53px;
+height: 17px;
+left: 16px;
+top: 220px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 14.6346px;
+line-height: 17px;
+font-variant: all-small-caps;
+
+color: #FFFFFF;
+
+
+
+/* akar-icons:facebook-fill */
+
+position: absolute;
+width: 24px;
+height: 24px;
+right: 1319px;
+top: 218px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.89%;
+right: 89.36%;
+top: 61.93%;
+bottom: 31.03%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 11.18%;
+right: 87.13%;
+top: 61.93%;
+bottom: 31.25%;
+
+background: #FFFFFF;
+
+
+/* Company */
+
+position: absolute;
+width: 123px;
+height: 31px;
+left: 538px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+
+color: #FFFFFF;
+
+
+
+/* Services */
+
+position: absolute;
+width: 86px;
+height: 30px;
+left: 755px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Contact */
+
+position: absolute;
+width: 83px;
+height: 30px;
+left: 1043px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* About Us Industries Contact Us */
+
+position: absolute;
+width: 129px;
+height: 137px;
+left: calc(50% - 129px/2 - 118.5px);
+top: calc(50% - 137px/2 - 14.5px);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Glass Coating Screen Printing Hot Stamp Printing Decal Application */
+
+position: absolute;
+width: 154px;
+height: 168px;
+left: calc(50% - 154px/2 + 117px);
+top: calc(50% - 168px/2);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* info@shayonaglass.com +91 98765 43210 Gujarat, India */
+
+position: absolute;
+width: 198px;
+height: 120px;
+left: 1051px;
+top: 100px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 29.58%;
+bottom: 65.35%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 42.82%;
+bottom: 52.11%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+height: 8px;
+left: 71.94%;
+right: 27.5%;
+top: calc(50% - 8px/2 + 32px);
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 56.9%;
+bottom: 38.03%;
+
+background: #FFFFFF;
+
+
+/* Line 13 */
+
+position: absolute;
+width: 1440px;
+height: 0px;
+left: 0px;
+top: 306.5px;
+
+border: 1px solid #4E79C9;
+transform: rotate(0.1deg);
+
+/* service page */
+
+position: relative;
+width: 1440px;
+height: 2500px;
+
+background: #FFFFFF;
+
+
+/* NAVBAR */
+
+position: absolute;
+width: 1440px;
+height: 80px;
+right: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 12px;
+
+
+/* navbar */
+
+position: absolute;
+width: 182px;
+height: 87px;
+left: calc(50% - 182px/2 - 611px);
+top: 6px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001.jpg);
+
+
+/* BUTTON */
+
+position: absolute;
+width: 154px;
+height: 64px;
+left: 1215px;
+top: 9px;
+
+
+
+/* BUTTON */
+
+position: absolute;
+width: 134px;
+height: 44px;
+left: 10px;
+top: 10px;
+
+background: #1E88E5;
+border-radius: 12px;
+
+
+/* Get a Quote */
+
+position: absolute;
+width: 114px;
+height: 24px;
+left: 10px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 18 */
+
+position: absolute;
+width: 1440px;
+height: 430px;
+left: 0px;
+top: 80px;
+
+background: #F5F8FF;
+
+
+/* OUR SERVICES */
+
+position: absolute;
+width: 366px;
+height: 68px;
+left: 189px;
+top: 178px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 52px;
+line-height: 68px;
+/* identical to box height */
+
+color: #0B1B45;
+
+
+
+/* We offer a complete range of glass decoration services tailored to meet diverse industry needs with advanced technology and skilled craftsmanship. */
+
+position: absolute;
+width: 669px;
+height: 92px;
+left: 189px;
+top: 271px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #666666;
+
+
+
+/* Frame 21 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 40px;
+
+position: absolute;
+width: 570px;
+height: 24px;
+left: 515px;
+top: 31px;
+
+
+
+/* Home */
+
+width: 56px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* About us */
+
+width: 85px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Services */
+
+width: 82px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* products */
+
+width: 84px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Contact us */
+
+width: 103px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Frame 46 */
+
+position: absolute;
+width: 233px;
+height: 61px;
+left: 189px;
+top: 404px;
+
+background: #1E88E5;
+border-radius: 12px;
+
+
+/* Explore Services */
+
+position: absolute;
+width: 171px;
+height: 29px;
+left: calc(50% - 171px/2);
+top: calc(50% - 29px/2);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 29px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Ellipse 8 */
+
+position: absolute;
+width: 368px;
+height: 446px;
+left: 942px;
+top: 103px;
+
+background: rgba(13, 71, 217, 0.61);
+box-shadow: 0px 4px 5.6px 17px rgba(0, 0, 0, 0.25);
+transform: rotate(90deg);
+
+
+/* Media (1)-Photoroom 2 */
+
+position: absolute;
+width: 419px;
+height: 388px;
+left: 900px;
+top: 99px;
+
+background: url(Media (1)-Photoroom.png);
+
+
+/* Rectangle 20 */
+
+position: absolute;
+width: 1438px;
+height: 988px;
+left: 2px;
+top: 506px;
+
+background: #FFFFFF;
+
+
+/* Rectangle 19 */
+
+position: absolute;
+width: 280px;
+height: 800px;
+left: 49px;
+top: 660px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+
+/* Rectangle 21 */
+
+position: absolute;
+width: 280px;
+height: 800px;
+left: 403px;
+top: 660px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+
+/* Rectangle 22 */
+
+position: absolute;
+width: 280px;
+height: 800px;
+left: 760px;
+top: 660px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+
+/* Rectangle 23 */
+
+position: absolute;
+width: 280px;
+height: 800px;
+left: 1110px;
+top: 660px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+
+/* Frame 23 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 287px;
+
+position: absolute;
+width: 1141px;
+height: 70px;
+left: 158px;
+top: 678px;
+
+
+
+/* Ellipse 9 */
+
+width: 70px;
+height: 70px;
+
+background: #1E88E5;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 10 */
+
+width: 70px;
+height: 70px;
+
+background: #11356C;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Ellipse 11 */
+
+width: 70px;
+height: 70px;
+
+background: #1E88E5;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Ellipse 12 */
+
+width: 70px;
+height: 70px;
+
+background: #1E88E5;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* 04 */
+
+position: absolute;
+width: 42px;
+height: 42px;
+left: 1243px;
+top: 692px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* 01 */
+
+position: absolute;
+width: 32px;
+height: 42px;
+left: 177px;
+top: 692px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* 02 */
+
+position: absolute;
+width: 40px;
+height: 42px;
+left: 532px;
+top: 692px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* 03 */
+
+position: absolute;
+height: 42px;
+left: 776px;
+right: 404px;
+top: 692px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+text-align: center;
+
+color: #FFFFFF;
+
+
+
+/* Frame 23 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 156px;
+
+position: absolute;
+width: 1246px;
+height: 26px;
+left: calc(50% - 1246px/2 + 33px);
+top: 773px;
+
+
+
+/* GLASS COATING */
+
+width: 155px;
+height: 26px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #0B1B45;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* SCREEN PRINTING */
+
+width: 169px;
+height: 26px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #0B1B45;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* HOT STAMP PRINTING */
+
+width: 260px;
+height: 26px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+text-align: center;
+
+color: #0B1B45;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* DECAL APPLICATION */
+
+width: 194px;
+height: 26px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #0B1B45;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* We provide high-quality coating solutions that enhance the appearance, texture, and durability of glass bottles and containers. Our coatings are available in various finishes such as matte, glossy, frosted, and custom colors. */
+
+position: absolute;
+width: 236px;
+height: 162px;
+left: 70px;
+top: 997px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 20px;
+
+color: #666666;
+
+
+
+/* Frame 74 */
+
+position: absolute;
+width: 245px;
+height: 115px;
+left: 434px;
+top: 997px;
+
+
+
+/* Our screen printing service ensures sharp, durable, and precise designs on glass surfaces. Ideal for logos, branding, and product information with long-lasting results. */
+
+position: absolute;
+width: 245px;
+height: 115px;
+left: 0px;
+top: 0px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 20px;
+
+color: #666666;
+
+
+
+/* We offer premium hot stamping services to give your products a luxurious metallic finish, including gold, -silver, and other foil effects. */
+
+position: absolute;
+width: 260px;
+height: 92px;
+left: 784px;
+top: 1004px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 20px;
+
+color: #666666;
+
+
+
+/* Our decal solutions allow for detailed and multi-color designs, providing flexibility and creativity for complex artwork on glass and ceramic surfaces. */
+
+position: absolute;
+width: 208px;
+height: 120px;
+left: 1142px;
+top: 997px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 20px;
+
+color: #666666;
+
+
+
+/* Frame 23 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 287px;
+
+position: absolute;
+width: 1141px;
+height: 70px;
+left: 165px;
+top: 854px;
+
+
+
+/* spray-bottle 1 */
+
+width: 70px;
+height: 70px;
+
+background: url(spray-bottle (1).png);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* printing */
+
+width: 70px;
+height: 70px;
+
+background: url(print.png);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* stamp */
+
+width: 70px;
+height: 70px;
+
+background: url(stamp (2).png);
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* decal */
+
+width: 70px;
+height: 70px;
+
+background: url(favorite.png);
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 23 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 74px;
+
+position: absolute;
+width: 1342px;
+height: 187px;
+left: 49px;
+top: 1273px;
+
+
+
+/* Media (3) 1 */
+
+width: 280px;
+height: 187px;
+
+background: url(Media (3).jpg);
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Media (3) 2 */
+
+width: 280px;
+height: 187px;
+
+background: url(Selected photo (1).jpg);
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Media (3) 3 */
+
+width: 280px;
+height: 187px;
+
+background: url(Media (5).jpg);
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Media (3) 4 */
+
+width: 280px;
+height: 187px;
+
+background: url(Media (7).jpg);
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Rectangle 24 */
+
+position: absolute;
+width: 1440px;
+height: 380px;
+left: 0px;
+top: 1492px;
+
+background: #F5F8FF;
+
+
+/* Rectangle 25 */
+
+position: absolute;
+width: 1438px;
+height: 653px;
+left: 2px;
+top: 1494px;
+
+background: #F5F8FF;
+
+
+/* Frame 65 */
+
+position: absolute;
+width: 1440px;
+height: 352px;
+left: 0px;
+top: 2148px;
+
+background: #031B44;
+
+
+/* SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom 1 */
+
+position: absolute;
+width: 238px;
+height: 122.55px;
+left: calc(50% - 238px/2 - 588px);
+top: 76px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom.png);
+
+
+/* Rectangle 12 */
+
+position: absolute;
+width: 1429px;
+height: 40px;
+left: 0px;
+top: 315px;
+
+
+
+/* copyright© 2026. All Rights Reserved */
+
+position: absolute;
+width: 289px;
+left: 16px;
+top: 315px;
+bottom: 21px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* Social: */
+
+position: absolute;
+width: 53px;
+height: 17px;
+left: 16px;
+top: 220px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 14.6346px;
+line-height: 17px;
+font-variant: all-small-caps;
+
+color: #FFFFFF;
+
+
+
+/* akar-icons:facebook-fill */
+
+position: absolute;
+width: 24px;
+height: 24px;
+right: 1319px;
+top: 218px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.89%;
+right: 89.36%;
+top: 61.93%;
+bottom: 31.03%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 11.18%;
+right: 87.13%;
+top: 61.93%;
+bottom: 31.25%;
+
+background: #FFFFFF;
+
+
+/* Company */
+
+position: absolute;
+width: 123px;
+height: 31px;
+left: 538px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+
+color: #FFFFFF;
+
+
+
+/* Services */
+
+position: absolute;
+width: 86px;
+height: 30px;
+left: 755px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Contact */
+
+position: absolute;
+width: 83px;
+height: 30px;
+left: 1043px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* About Us Industries Contact Us */
+
+position: absolute;
+width: 129px;
+height: 137px;
+left: calc(50% - 129px/2 - 118.5px);
+top: calc(50% - 137px/2 - 14.5px);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Glass Coating Screen Printing Hot Stamp Printing Decal Application */
+
+position: absolute;
+width: 154px;
+height: 168px;
+left: calc(50% - 154px/2 + 117px);
+top: calc(50% - 168px/2);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* info@shayonaglass.com +91 98765 43210 Gujarat, India */
+
+position: absolute;
+width: 198px;
+height: 120px;
+left: 1051px;
+top: 100px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 29.58%;
+bottom: 65.35%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 42.82%;
+bottom: 52.11%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+height: 8px;
+left: 71.94%;
+right: 27.5%;
+top: calc(50% - 8px/2 + 32px);
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 56.9%;
+bottom: 38.03%;
+
+background: #FFFFFF;
+
+
+/* Line 13 */
+
+position: absolute;
+width: 1440px;
+height: 0px;
+left: 0px;
+top: 304px;
+
+border: 1px solid #4E79C9;
+transform: rotate(-0.12deg);
+
+
+/* Ellipse 13 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: calc(50% - 100px/2 - 21px);
+top: calc(50% - 100px/2 + 520px);
+
+background: #0B1B45;
+
+
+/* Ellipse 16 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: calc(50% - 100px/2 + 250px);
+top: calc(50% - 100px/2 + 520px);
+
+background: #0B1B45;
+
+
+/* Ellipse 17 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: calc(50% - 100px/2 + 522px);
+top: calc(50% - 100px/2 + 519px);
+
+background: #0B1B45;
+
+
+/* Ellipse 14 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: calc(50% - 100px/2 - 289px);
+top: calc(50% - 100px/2 + 520px);
+
+background: #0B1B45;
+
+
+/* OUR PROCESS */
+
+position: absolute;
+width: 216px;
+height: 42px;
+left: calc(50% - 216px/2);
+top: 1531px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 32px;
+line-height: 42px;
+/* identical to box height */
+
+color: #0B1B45;
+
+
+
+/* Design & Sample */
+
+position: absolute;
+width: 160px;
+height: 26px;
+left: 381px;
+top: 1828px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Production */
+
+position: absolute;
+width: 104px;
+height: 26px;
+left: 649px;
+top: 1828px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Quality Check */
+
+position: absolute;
+width: 133px;
+height: 26px;
+left: 922px;
+top: 1828px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Delivery */
+
+position: absolute;
+width: 77px;
+height: 26px;
+left: 1203px;
+top: 1828px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Creating design and sample */
+
+position: absolute;
+width: 216px;
+height: 78px;
+left: 373px;
+top: 1880px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+
+color: #000000;
+
+
+
+/* High - quality decoration process */
+
+position: absolute;
+width: 216px;
+height: 78px;
+left: 641px;
+top: 1880px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+
+color: #000000;
+
+
+
+/* Strict quality assurance */
+
+position: absolute;
+width: 133px;
+height: 46px;
+left: 919px;
+top: 1882px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+
+color: #000000;
+
+
+
+/* On -time safe delivery */
+
+position: absolute;
+width: 193px;
+height: 78px;
+left: 1175px;
+top: 1880px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+
+color: #000000;
+
+
+
+/* Line 21 */
+
+position: absolute;
+width: 166.93px;
+height: 4.36px;
+left: 482px;
+top: 1769.77px;
+
+border: 1px solid #000000;
+transform: rotate(-1.5deg);
+
+
+/* Line 25 */
+
+position: absolute;
+width: 166.93px;
+height: 4.36px;
+left: 750px;
+top: 1770px;
+
+border: 1px solid #000000;
+transform: rotate(-1.5deg);
+
+
+/* Line 26 */
+
+position: absolute;
+width: 166.93px;
+height: 4.36px;
+left: 1022px;
+top: 1765px;
+
+border: 1px solid #000000;
+transform: rotate(-1.5deg);
+
+
+/* Line 22 */
+
+position: absolute;
+width: 166.94px;
+height: 4.36px;
+left: 218px;
+top: 1765.74px;
+
+border: 1px solid #000000;
+transform: rotate(-1.5deg);
+
+
+/* Ellipse 15 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 119px;
+top: 1720px;
+
+background: #0B1B45;
+
+
+/* Consultion */
+
+position: absolute;
+height: 26px;
+left: 119px;
+right: 1188px;
+top: 1828px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Understanding your needs */
+
+position: absolute;
+height: 78px;
+left: 91px;
+right: 1133px;
+top: 1882px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+
+color: #000000;
+
+
+
+/* discussion 1 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: calc(50% - 50px/2 - 551px);
+top: calc(50% - 50px/2 + 520px);
+
+background: url(discussion.png);
+
+
+/* prototype 1 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: 406px;
+top: 1745px;
+
+background: url(prototype.png);
+
+
+/* prototype 2 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: 674px;
+top: 1744px;
+
+background: url(factory.png);
+
+
+/* prototype 3 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: 944px;
+top: 1745px;
+
+background: url(quality-control.png);
+
+
+/* prototype 4 */
+
+position: absolute;
+width: 50px;
+height: 50px;
+left: 1214px;
+top: 1745px;
+
+background: url(delivery.png);
+
+
+/* Line 29 */
+
+position: absolute;
+width: 79.89px;
+height: 3.8px;
+left: 189.02px;
+top: 238.07px;
+
+border: 2px solid #4E79C9;
+transform: rotate(2.73deg);
+/* contact page */
+
+position: relative;
+width: 1440px;
+height: 2037px;
+
+background: #FFFFFF;
+
+
+/* NAVBAR */
+
+position: absolute;
+width: 1440px;
+height: 80px;
+right: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 12px;
+
+
+/* navbar */
+
+position: absolute;
+width: 182px;
+height: 87px;
+left: calc(50% - 182px/2 - 615px);
+top: 4px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001.jpg);
+
+
+/* Frame 66 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 40px;
+
+position: absolute;
+width: 570px;
+height: 24px;
+left: 515px;
+top: 29px;
+
+
+
+/* Home */
+
+width: 56px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* About us */
+
+width: 85px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Services */
+
+width: 82px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* products */
+
+width: 84px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Contact us */
+
+width: 103px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* BUTTON */
+
+position: absolute;
+width: 154px;
+height: 64px;
+left: 1218px;
+top: 9px;
+
+
+
+/* BUTTON */
+
+position: absolute;
+width: 134px;
+height: 44px;
+left: 10px;
+top: 10px;
+
+background: #1E88E5;
+border-radius: 12px;
+
+
+/* Get a Quote */
+
+position: absolute;
+width: 114px;
+height: 24px;
+left: 10px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Frame 71 */
+
+position: absolute;
+width: 1440px;
+height: 430px;
+left: 0px;
+top: 80px;
+
+background: #F5F8FF;
+
+
+/* Ellipse 8 */
+
+position: absolute;
+width: 368px;
+height: 446px;
+left: 923px;
+top: 20px;
+
+background: rgba(13, 71, 217, 0.6);
+box-shadow: 0px 4px 5.6px 17px rgba(0, 0, 0, 0.25);
+transform: rotate(90deg);
+
+
+/* Media (1)-Photoroom 2 */
+
+position: absolute;
+width: 419px;
+height: 388px;
+left: 900px;
+top: 20px;
+
+background: url(Media (1)-Photoroom.png);
+
+
+/* CONTACT US */
+
+position: absolute;
+width: 328px;
+height: 68px;
+left: 189px;
+top: 98px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 52px;
+line-height: 68px;
+/* identical to box height */
+
+color: #0B1B45;
+
+
+
+/* We are here to help and answer any question you might have. We look forward to hearing from you. */
+
+position: absolute;
+width: 669px;
+height: 92px;
+left: 189px;
+top: 190px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #666666;
+
+
+
+/* Line 27 */
+
+position: absolute;
+width: 79.89px;
+height: 3.8px;
+left: 189.02px;
+top: 157.7px;
+
+border: 2px solid #4E79C9;
+transform: rotate(2.73deg);
+
+
+/* Line 28 */
+
+position: absolute;
+width: 79.89px;
+height: 3.8px;
+left: 189.02px;
+top: 157.7px;
+
+border: 2px solid #4E79C9;
+transform: rotate(2.73deg);
+
+
+/* Frame 70 */
+
+position: absolute;
+width: 70px;
+height: 45px;
+left: 777px;
+top: 59px;
+
+
+
+/* Ellipse 18 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 0px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 20 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 0px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 23 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 13px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 26 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 13px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 27 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 13px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 28 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 13px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 24 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 26px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 29 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 26px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 31 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 26px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 33 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 26px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 25 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 39px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 30 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 39px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 32 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 39px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 34 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 39px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 22 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 0px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 21 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 0px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 19 */
+
+position: absolute;
+width: 3px;
+height: 6px;
+left: 736px;
+top: 34px;
+
+
+
+/* Rectangle 26 */
+
+position: absolute;
+width: 347px;
+height: 600px;
+left: 86px;
+top: 593px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+
+/* Rectangle 27 */
+
+position: absolute;
+width: 871px;
+height: 600px;
+left: 489px;
+top: 593px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 16px;
+
+
+/* GET IN TOUCH */
+
+position: absolute;
+width: 167px;
+height: 31px;
+left: 176px;
+top: 609px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 31px;
+
+color: #0B1B45;
+
+
+
+/* SEND US MESSAGE */
+
+position: absolute;
+width: 219px;
+height: 31px;
+left: calc(50% - 219px/2 - 97.5px);
+top: 609px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 31px;
+
+color: #0B1B45;
+
+
+
+/* Frame 72 */
+
+position: absolute;
+width: 71px;
+height: 392px;
+left: 105px;
+top: 685px;
+
+
+
+/* Rectangle 28 */
+
+position: absolute;
+width: 65px;
+height: 65px;
+left: 0px;
+top: 0px;
+
+background: #1E88E5;
+border-radius: 10px;
+
+
+/* Rectangle 29 */
+
+position: absolute;
+width: 65px;
+height: 65px;
+left: 0px;
+top: 109px;
+
+background: #1E88E5;
+border-radius: 10px;
+
+
+/* Rectangle 30 */
+
+position: absolute;
+width: 65px;
+height: 65px;
+left: 0px;
+top: 218px;
+
+background: #1E88E5;
+border-radius: 10px;
+
+
+/* Rectangle 31 */
+
+position: absolute;
+width: 65px;
+height: 65px;
+left: 0px;
+top: 327px;
+
+background: #1E88E5;
+border-radius: 10px;
+
+
+/* Vector */
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: calc(50% - 35px/2 - 3px);
+top: 15px;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: calc(50% - 35px/2 - 3px);
+top: 15px;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 21.13%;
+right: 29.58%;
+top: 31.63%;
+bottom: 59.44%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 21.13%;
+right: 29.58%;
+top: 87.24%;
+bottom: 3.83%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 21.13%;
+right: 29.58%;
+top: 59.44%;
+bottom: 31.63%;
+
+background: #FFFFFF;
+
+
+/* Phone */
+
+position: absolute;
+height: 31px;
+left: 189px;
+right: 1077px;
+top: 687px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+
+/* +91 9876543210 */
+
+position: absolute;
+width: 151px;
+height: 26px;
+left: 189px;
+top: 718px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #666666;
+
+
+
+/* info@shayonaglass.com */
+
+position: absolute;
+width: 232px;
+height: 26px;
+left: 189px;
+top: 818px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #666666;
+
+
+
+/* Rajkot,Gujrat,India */
+
+position: absolute;
+width: 232px;
+height: 26px;
+left: 189px;
+top: 917px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #666666;
+
+
+
+/* Mon - Sat 9:00 AM - 6:00 PM Sunday Closed */
+
+position: absolute;
+width: 232px;
+height: 52px;
+left: 192px;
+top: 1035px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 26px;
+
+color: #666666;
+
+
+
+/* Email */
+
+position: absolute;
+height: 31px;
+left: 189px;
+right: 1077px;
+top: 794px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+
+/* Address */
+
+position: absolute;
+height: 40px;
+left: 189px;
+right: 1077px;
+top: 890px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+
+/* Working Hours */
+
+position: absolute;
+height: 31px;
+left: 189px;
+right: 1077px;
+top: 1006px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+
+/* Rectangle 32 */
+
+position: absolute;
+width: 320px;
+height: 50px;
+left: 515px;
+top: 685px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+
+/* Rectangle 33 */
+
+position: absolute;
+width: 320px;
+height: 50px;
+left: 950px;
+top: 685px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+
+/* Rectangle 34 */
+
+position: absolute;
+width: 660px;
+height: 50px;
+left: 515px;
+top: 788px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+
+/* Rectangle 35 */
+
+position: absolute;
+width: 660px;
+height: 140px;
+left: 515px;
+top: 895px;
+
+background: #FFFFFF;
+border: 1px solid #D9D9D9;
+border-radius: 8px;
+
+
+/* Your Name */
+
+position: absolute;
+width: 71px;
+height: 20px;
+left: 527px;
+top: 703px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 100;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Subject */
+
+position: absolute;
+width: 49px;
+height: 20px;
+left: 527px;
+top: 798px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 100;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Your Message */
+
+position: absolute;
+width: 88px;
+height: 20px;
+left: 528px;
+top: 917px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 100;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Your Email */
+
+position: absolute;
+width: 67px;
+height: 20px;
+left: 963px;
+top: 703px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 100;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Frame 46 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 16px 21px;
+gap: 11px;
+
+position: absolute;
+width: 223px;
+height: 61px;
+left: 515px;
+top: 1092px;
+
+background: #1E88E5;
+border-radius: 12px;
+
+
+/* Send Message */
+
+width: 150px;
+height: 29px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 29px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+width: 20px;
+height: 19.99px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 65 */
+
+position: absolute;
+width: 1440px;
+height: 352px;
+left: 0px;
+top: 1685px;
+
+background: #031B44;
+
+
+/* SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom 1 */
+
+position: absolute;
+width: 238px;
+height: 122.55px;
+left: calc(50% - 238px/2 - 588px);
+top: 76px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom.png);
+
+
+/* Rectangle 12 */
+
+position: absolute;
+width: 1429px;
+height: 40px;
+left: 0px;
+top: 315px;
+
+
+
+/* copyright© 2026. All Rights Reserved */
+
+position: absolute;
+width: 289px;
+left: 16px;
+top: 315px;
+bottom: 21px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* Social: */
+
+position: absolute;
+width: 53px;
+height: 17px;
+left: 16px;
+top: 220px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 14.6346px;
+line-height: 17px;
+font-variant: all-small-caps;
+
+color: #FFFFFF;
+
+
+
+/* akar-icons:facebook-fill */
+
+position: absolute;
+width: 24px;
+height: 24px;
+right: 1319px;
+top: 218px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.89%;
+right: 89.36%;
+top: 61.93%;
+bottom: 31.03%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 11.18%;
+right: 87.13%;
+top: 61.93%;
+bottom: 31.25%;
+
+background: #FFFFFF;
+
+
+/* Company */
+
+position: absolute;
+width: 123px;
+height: 31px;
+left: 538px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+
+color: #FFFFFF;
+
+
+
+/* Services */
+
+position: absolute;
+width: 86px;
+height: 30px;
+left: 755px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Contact */
+
+position: absolute;
+width: 83px;
+height: 30px;
+left: 1043px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* About Us Industries Contact Us */
+
+position: absolute;
+width: 129px;
+height: 137px;
+left: calc(50% - 129px/2 - 118.5px);
+top: calc(50% - 137px/2 - 14.5px);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Glass Coating Screen Printing Hot Stamp Printing Decal Application */
+
+position: absolute;
+width: 154px;
+height: 168px;
+left: calc(50% - 154px/2 + 117px);
+top: calc(50% - 168px/2);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* info@shayonaglass.com +91 98765 43210 Gujarat, India */
+
+position: absolute;
+width: 198px;
+height: 120px;
+left: 1051px;
+top: 100px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 29.58%;
+bottom: 65.35%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 42.82%;
+bottom: 52.11%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+height: 8px;
+left: 71.94%;
+right: 27.5%;
+top: calc(50% - 8px/2 + 32px);
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 56.9%;
+bottom: 38.03%;
+
+background: #FFFFFF;
+
+
+/* Line 13 */
+
+position: absolute;
+width: 1440px;
+height: 0px;
+left: 0px;
+top: 305.99px;
+
+border: 1px solid #4E79C9;
+transform: rotate(-0.04deg);
+
+
+/* Rectangle 36 */
+
+position: absolute;
+width: 1274px;
+height: 397px;
+left: 86px;
+top: 1250px;
+
+background: url(image.png);
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 10px;
+/* our client */
+
+position: relative;
+width: 1440px;
+height: 3167px;
+
+background: #FFFFFF;
+
+
+/* NAVBAR */
+
+position: absolute;
+width: 1440px;
+height: 80px;
+right: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+border-radius: 12px;
+
+
+/* BUTTON */
+
+position: absolute;
+width: 154px;
+height: 64px;
+left: 1220px;
+top: 10px;
+
+
+
+/* BUTTON */
+
+position: absolute;
+width: 134px;
+height: 44px;
+left: 10px;
+top: 10px;
+
+background: #1E88E5;
+border-radius: 12px;
+
+
+/* Get a Quote */
+
+position: absolute;
+width: 114px;
+height: 24px;
+left: 10px;
+top: 10px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Frame 73 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 40px;
+
+position: absolute;
+width: 570px;
+height: 24px;
+left: 406px;
+top: 28px;
+
+
+
+/* Home */
+
+width: 56px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* About us */
+
+width: 85px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Services */
+
+width: 82px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* products */
+
+width: 84px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Contact us */
+
+width: 103px;
+height: 24px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+
+color: #333333;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* navbar */
+
+position: absolute;
+height: 87px;
+left: 14px;
+right: 1244px;
+top: 2px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001.jpg);
+
+
+/* Frame 73 */
+
+position: absolute;
+width: 1440px;
+height: 430px;
+left: 0px;
+top: 80px;
+
+/* bg
+
+a
+*/
+background: linear-gradient(180deg, #0B2A5B 0%, #4E79C9 100%);
+
+
+/* Media (1)-Photoroom 2 */
+
+position: absolute;
+width: 360px;
+height: 334px;
+left: 885px;
+top: 95px;
+
+background: url(Media (1)-Photoroom.png);
+
+
+/* OUR */
+
+position: absolute;
+width: 110px;
+height: 68px;
+left: 79px;
+top: 91px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 52px;
+line-height: 68px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Line 28 */
+
+position: absolute;
+width: 79.89px;
+height: 3.8px;
+left: 94px;
+top: 161px;
+
+border: 2px solid #FFFFFF;
+transform: rotate(2.73deg);
+
+
+/* Ellipse 19 */
+
+position: absolute;
+width: 3px;
+height: 6px;
+left: 736px;
+top: 34px;
+
+
+
+/* Frame 46 */
+
+position: absolute;
+width: 233px;
+height: 61px;
+left: 79px;
+top: 319px;
+
+background: #1E88E5;
+border-radius: 12px;
+
+
+/* CLIENTS */
+
+position: absolute;
+height: 68px;
+left: 205px;
+right: 566px;
+top: 91px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 52px;
+line-height: 68px;
+/* identical to box height */
+
+color: #6EA8FF;
+
+
+
+/* We are proud to be the trusted partner for leading brands across the globe. Their trust inspires us to deliver excellence in every creation. */
+
+position: absolute;
+height: 92px;
+left: 82px;
+right: 689px;
+top: 201px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+
+/* Explore Our Work */
+
+position: absolute;
+height: 29px;
+left: 100px;
+right: 1130px;
+top: 335px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 22px;
+line-height: 29px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Ellipse 36 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 160px;
+height: 160px;
+left: 732px;
+top: 102px;
+
+background: rgba(255, 255, 255, 0.08);
+border: 2px solid rgba(255, 255, 255, 0.35);
+
+
+/* Ellipse 38 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 220px;
+height: 220px;
+left: 1208px;
+top: 15px;
+
+background: rgba(255, 255, 255, 0.08);
+border: 2px solid rgba(255, 255, 255, 0.35);
+
+
+/* Ellipse 37 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 150px;
+height: 150px;
+left: 892px;
+top: 9px;
+
+background: rgba(255, 255, 255, 0.08);
+border: 2px solid rgba(255, 255, 255, 0.35);
+
+
+/* Frame 70 */
+
+position: absolute;
+width: 70px;
+height: 45px;
+left: 599px;
+top: 102px;
+
+
+
+/* Ellipse 18 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 0px;
+
+background: #1E88E5;
+
+
+/* Ellipse 20 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 0px;
+
+background: #1E88E5;
+
+
+/* Ellipse 23 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 13px;
+
+background: #1E88E5;
+
+
+/* Ellipse 26 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 13px;
+
+background: #1E88E5;
+
+
+/* Ellipse 27 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 13px;
+
+background: #1E88E5;
+
+
+/* Ellipse 28 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 13px;
+
+background: #1E88E5;
+
+
+/* Ellipse 24 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 26px;
+
+background: #1E88E5;
+
+
+/* Ellipse 29 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 26px;
+
+background: #1E88E5;
+
+
+/* Ellipse 31 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 26px;
+
+background: #1E88E5;
+
+
+/* Ellipse 33 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 26px;
+
+background: #1E88E5;
+
+
+/* Ellipse 25 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 39px;
+
+background: #1E88E5;
+
+
+/* Ellipse 30 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 39px;
+
+background: #1E88E5;
+
+
+/* Ellipse 32 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 39px;
+
+background: #1E88E5;
+
+
+/* Ellipse 34 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 39px;
+
+background: #1E88E5;
+
+
+/* Ellipse 22 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 0px;
+
+background: #1E88E5;
+
+
+/* Ellipse 21 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 0px;
+
+background: #1E88E5;
+
+
+/* Ellipse 39 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 120px;
+height: 120px;
+left: 716px;
+top: 284px;
+
+background: rgba(255, 255, 255, 0.08);
+border: 2px solid rgba(255, 255, 255, 0.35);
+
+
+/* Frame 71 */
+
+position: absolute;
+width: 70px;
+height: 45px;
+left: 1341px;
+top: 305px;
+
+
+
+/* Ellipse 18 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 0px;
+
+background: #1E88E5;
+
+
+/* Ellipse 20 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 0px;
+
+background: #1E88E5;
+
+
+/* Ellipse 23 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 13px;
+
+background: #1E88E5;
+
+
+/* Ellipse 26 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 13px;
+
+background: #1E88E5;
+
+
+/* Ellipse 27 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 13px;
+
+background: #1E88E5;
+
+
+/* Ellipse 28 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 13px;
+
+background: #1E88E5;
+
+
+/* Ellipse 24 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 26px;
+
+background: #1E88E5;
+
+
+/* Ellipse 29 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 26px;
+
+background: #1E88E5;
+
+
+/* Ellipse 31 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 26px;
+
+background: #1E88E5;
+
+
+/* Ellipse 33 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 26px;
+
+background: #1E88E5;
+
+
+/* Ellipse 25 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 0px;
+top: 39px;
+
+background: #1E88E5;
+
+
+/* Ellipse 30 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 16px;
+top: 39px;
+
+background: #1E88E5;
+
+
+/* Ellipse 32 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 39px;
+
+background: #1E88E5;
+
+
+/* Ellipse 34 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 39px;
+
+background: #1E88E5;
+
+
+/* Ellipse 22 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 32px;
+top: 0px;
+
+background: #1E88E5;
+
+
+/* Ellipse 21 */
+
+position: absolute;
+width: 6px;
+height: 6px;
+left: 48px;
+top: 0px;
+
+background: #1E88E5;
+
+
+/* Media (1)-Photoroom (1) 1 */
+
+position: absolute;
+width: 265px;
+height: 165px;
+left: calc(50% - 265px/2 + 620.5px);
+top: 45px;
+
+background: url(Media (1)-Photoroom (1).png);
+
+
+/* Media (3)-Photoroom 1 */
+
+position: absolute;
+width: 159px;
+height: 114px;
+left: 892px;
+top: 27px;
+
+background: url(Media (3)-Photoroom.png);
+
+
+/* Media (2)-Photoroom 1 */
+
+position: absolute;
+width: 212px;
+height: 112px;
+left: 720px;
+top: 134px;
+
+background: url(Media (2)-Photoroom.png);
+
+
+/* Media (4)-Photoroom 1 */
+
+position: absolute;
+width: 143px;
+height: 85px;
+left: 704px;
+top: 301px;
+
+background: url(Media (4)-Photoroom.png);
+
+
+/* Rectangle 37 */
+
+position: absolute;
+width: 1440px;
+height: 1202px;
+left: 0px;
+top: 428px;
+
+background: #D9D9D9;
+
+
+/* TRUST BY LANDING BRANSD */
+
+position: absolute;
+width: 326px;
+height: 26px;
+left: calc(50% - 326px/2);
+top: 570px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #11356C;
+
+
+
+/* Brands That Trust Us */
+
+position: absolute;
+width: 414px;
+height: 52px;
+left: calc(50% - 414px/2);
+top: 606px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 40px;
+line-height: 52px;
+/* identical to box height */
+
+color: #0B1B45;
+
+
+
+/* Line 31 */
+
+position: absolute;
+width: 72.01px;
+height: 2.09px;
+left: 681.96px;
+top: 656.41px;
+
+border: 2px solid #1E88E5;
+transform: rotate(-1.66deg);
+
+
+/* Line 32 */
+
+position: absolute;
+width: 72.01px;
+height: 2.14px;
+left: 670px;
+top: 1967.94px;
+
+border: 7px solid #1E88E5;
+transform: rotate(-1.66deg);
+
+
+/* Frame 22 */
+
+position: absolute;
+width: 1259px;
+height: 46px;
+left: 101px;
+top: 721px;
+
+
+
+/* Rectangle 38 */
+
+position: absolute;
+width: 169px;
+height: 46px;
+left: 0px;
+top: 0px;
+
+background: #1E88E5;
+border-radius: 200px;
+
+
+/* Rectangle 39 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 169px;
+height: 46px;
+left: 218px;
+top: 0px;
+
+background: #FFFFFF;
+border: 1px solid #1E88E5;
+border-radius: 200px;
+
+
+/* Rectangle 40 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 169px;
+height: 46px;
+left: 436px;
+top: 0px;
+
+background: #FFFFFF;
+border: 1px solid #1E88E5;
+border-radius: 200px;
+
+
+/* Rectangle 41 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 169px;
+height: 46px;
+left: 654px;
+top: 0px;
+
+background: #FFFFFF;
+border: 1px solid #1E88E5;
+border-radius: 200px;
+
+
+/* Rectangle 42 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 169px;
+height: 46px;
+left: 872px;
+top: 0px;
+
+background: #FFFFFF;
+border: 1px solid #1E88E5;
+border-radius: 200px;
+
+
+/* Rectangle 43 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 169px;
+height: 46px;
+left: 1090px;
+top: 0px;
+
+background: #FFFFFF;
+border: 1px solid #1E88E5;
+border-radius: 200px;
+
+
+/* Frame 78 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px;
+gap: 10px;
+
+position: absolute;
+width: 57px;
+height: 27px;
+left: 51px;
+top: 9px;
+
+
+
+/* All */
+
+width: 37px;
+height: 31px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frgrance */
+
+position: absolute;
+width: 87px;
+height: 26px;
+left: calc(50% - 87px/2 - 327px);
+top: calc(50% - 26px/2);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Cosmetics */
+
+position: absolute;
+width: 102px;
+height: 26px;
+left: calc(50% - 102px/2 - 101.5px);
+top: calc(50% - 26px/2);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Beverage */
+
+position: absolute;
+width: 87px;
+height: 26px;
+left: calc(50% - 87px/2 + 109px);
+top: calc(50% - 26px/2);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* lifestyle */
+
+position: absolute;
+width: 87px;
+height: 26px;
+left: calc(50% - 87px/2 + 327px);
+top: calc(50% - 26px/2);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Packaging */
+
+position: absolute;
+width: 100px;
+height: 26px;
+left: calc(50% - 100px/2 + 551.5px);
+top: calc(50% - 26px/2);
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+/* identical to box height */
+
+color: #000000;
+
+
+
+/* Group 22 */
+
+position: absolute;
+width: 1321px;
+height: 772px;
+left: 55px;
+top: 856px;
+
+
+
+/* Rectangle 44 */
+
+position: absolute;
+width: 193px;
+height: 110px;
+left: 55px;
+top: 868px;
+
+background: url(download (1)-Photoroom.png);
+filter: drop-shadow(0px 4px 0px rgba(0, 0, 0, 0.25));
+border-radius: 8px;
+
+
+/* Rectangle 70 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 55px;
+top: 1021px;
+
+background: url(Screenshot_7-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 71 */
+
+position: absolute;
+width: 193px;
+height: 90px;
+left: 55px;
+top: 1186px;
+
+background: url(Media (2)-Photoroom (1).png);
+border-radius: 8px;
+
+
+/* Rectangle 72 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 55px;
+top: 1351px;
+
+background: url(Screenshot_18-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 54 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 337px;
+top: 856px;
+
+background: url(Screenshot_2-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 67 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 337px;
+top: 1007px;
+
+background: url(download (3)-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 68 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 337px;
+top: 1186px;
+
+background: url(Screenshot_14-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 69 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 337px;
+top: 1351px;
+
+background: url(Screenshot_19-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 73 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 151px;
+top: 1516px;
+
+background: url(Screenshot_23-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 74 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 460px;
+top: 1516px;
+
+background: url(Screenshot_24-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 75 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 769px;
+top: 1526px;
+
+background: #FFFFFF;
+border-radius: 8px;
+
+
+/* Rectangle 55 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 619px;
+top: 856px;
+
+background: url(Screenshot_3-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 64 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 619px;
+top: 1021px;
+
+background: url(Screenshot_4-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 65 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 619px;
+top: 1186px;
+
+background: url(Screenshot_15-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 66 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 619px;
+top: 1351px;
+
+background: url(Screenshot_20-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 56 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 901px;
+top: 856px;
+
+background: url(Screenshot_5-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 61 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 901px;
+top: 1021px;
+
+background: url(Screenshot_11-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 62 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 901px;
+top: 1186px;
+
+background: url(Screenshot_16-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 63 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 901px;
+top: 1351px;
+
+background: url(Screenshot_21-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 57 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 1183px;
+top: 856px;
+
+background: url(Screenshot_6-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 58 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 1183px;
+top: 1021px;
+
+background: url(Screenshot_12-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 59 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 1183px;
+top: 1186px;
+
+background: url(Screenshot_17-Photoroom.png);
+border-radius: 8px;
+
+
+/* Rectangle 60 */
+
+position: absolute;
+width: 193px;
+height: 102px;
+left: 1183px;
+top: 1351px;
+
+background: url(Screenshot_22-Photoroom.png);
+border-radius: 8px;
+
+
+/* Frame 79 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px 37px 46px 97px;
+gap: 10px;
+
+position: absolute;
+width: 1443px;
+height: 150px;
+left: 0px;
+top: 1659px;
+
+/* bg
+
+a
+*/
+background: linear-gradient(180deg, #0B2A5B 0%, #4E79C9 100%);
+border-radius: 8px;
+
+
+/* Frame 23 */
+
+width: 1306px;
+height: 80px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* customer 1 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 0px;
+top: 0px;
+
+background: url(customer.png);
+
+
+/* customer 2 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 327px;
+top: 0px;
+
+background: url(world.png);
+
+
+/* customer 3 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 654px;
+top: 0px;
+
+background: url(factory (1).png);
+
+
+/* customer 4 */
+
+position: absolute;
+width: 80px;
+height: 80px;
+left: 981px;
+top: 0px;
+
+background: url(deal.png);
+
+
+/* Happy Clients */
+
+position: absolute;
+width: 156px;
+height: 31px;
+left: 101px;
+top: 49px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+
+/* Countries */
+
+position: absolute;
+width: 109px;
+height: 31px;
+left: 428px;
+top: 49px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+
+/* Industries Served */
+
+position: absolute;
+width: 194px;
+height: 31px;
+left: 755px;
+top: 49px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+
+/* Client Retention */
+
+position: absolute;
+width: 178px;
+height: 31px;
+left: 1182px;
+top: 1728px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #FFFFFF;
+
+
+
+/* Frame 23 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 244px;
+
+position: absolute;
+width: 1060px;
+height: 47px;
+left: 239px;
+top: 1681px;
+
+
+
+/* 150+ */
+
+width: 82px;
+height: 47px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 36px;
+line-height: 47px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* 20+ */
+
+width: 82px;
+height: 47px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 36px;
+line-height: 47px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 10+ */
+
+width: 82px;
+height: 47px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 36px;
+line-height: 47px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* 98% */
+
+width: 82px;
+height: 47px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 600;
+font-size: 36px;
+line-height: 47px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* download (2)-Photoroom 1 */
+
+position: absolute;
+width: 160px;
+height: 56px;
+left: 791px;
+top: 1539px;
+
+background: url(download (2)-Photoroom.png);
+
+
+/* Rectangle 78 */
+
+position: absolute;
+width: 1440px;
+height: 500px;
+left: 3px;
+top: 1846px;
+
+background: #F5F8FF;
+
+
+/* Rectangle 79 */
+
+position: absolute;
+width: 414px;
+height: 250px;
+left: 80px;
+top: 1992px;
+
+background: #FFFFFF;
+border-radius: 10px;
+
+
+/* Rectangle 80 */
+
+position: absolute;
+width: 414px;
+height: 250px;
+left: 513px;
+top: 1992px;
+
+background: #FFFFFF;
+border-radius: 10px;
+
+
+/* Rectangle 81 */
+
+position: absolute;
+width: 414px;
+height: 250px;
+left: 946px;
+top: 1992px;
+
+background: #FFFFFF;
+border-radius: 10px;
+
+
+/* Shayona Glass Decor’s attention to detail and premium quality have elevated our brand packaging to a whole new level */
+
+position: absolute;
+width: 396px;
+height: 63px;
+left: 88px;
+top: 2054px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 21px;
+
+color: #666666;
+
+
+
+/* Exceptional craftsmanship, innovative designs and on-time delivery – that’s why we love working with Shayonal */
+
+position: absolute;
+width: 396px;
+height: 63px;
+left: 523px;
+top: 2054px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 21px;
+
+color: #666666;
+
+
+
+/* Their ability to understand our vision and deliver beyond expectations is truly remarkable */
+
+position: absolute;
+width: 396px;
+height: 42px;
+left: 958px;
+top: 2054px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 21px;
+
+color: #666666;
+
+
+
+/* What Our Client Say */
+
+position: absolute;
+width: 395px;
+height: 52px;
+left: calc(50% - 395px/2 + 0.5px);
+top: 1916px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 40px;
+line-height: 52px;
+/* identical to box height */
+
+color: #0B1B45;
+
+
+
+/* Line 33 */
+
+position: absolute;
+width: 72.01px;
+height: 2.09px;
+left: 660px;
+top: 1970px;
+
+border: 2px solid #1E88E5;
+transform: rotate(-1.66deg);
+
+
+/* CLIENT TESTIMONIALS */
+
+position: absolute;
+width: 252px;
+height: 31px;
+left: calc(50% - 252px/2);
+top: 1873px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+
+/* ri:double-quotes-l */
+
+position: absolute;
+width: 62px;
+height: 62px;
+left: calc(50% - 62px/2 - 593px);
+top: 1979px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 13.2%;
+top: 20.1%;
+bottom: 22.92%;
+
+background: #F5F8FF;
+
+
+/* Vector */
+
+position: absolute;
+width: 46.06px;
+height: 35.33px;
+left: calc(50% - 46.06px/2 - 159.97px);
+top: 1992px;
+
+background: #F5F8FF;
+
+
+/* Vector */
+
+position: absolute;
+height: 35.33px;
+left: 67.36%;
+right: 29.44%;
+top: 1992px;
+
+background: #F5F8FF;
+
+
+/* - Marketing Head */
+
+position: absolute;
+width: 131px;
+height: 21px;
+left: 100px;
+top: 2172px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 21px;
+/* identical to box height */
+
+color: #11356C;
+
+
+
+/* - Brand Manager */
+
+position: absolute;
+width: 127px;
+height: 21px;
+left: 523px;
+top: 2172px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 21px;
+/* identical to box height */
+
+color: #11356C;
+
+
+
+/* - Marketing Head */
+
+position: absolute;
+width: 131px;
+height: 21px;
+left: 962px;
+top: 2172px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 16px;
+line-height: 21px;
+/* identical to box height */
+
+color: #11356C;
+
+
+
+/* download (1)-Photoroom 1 */
+
+position: absolute;
+width: 103px;
+height: 103px;
+left: 357px;
+top: 2132px;
+
+background: url(download (1)-Photoroom.png);
+
+
+/* download (1)-Photoroom 3 */
+
+position: absolute;
+width: 103px;
+height: 103px;
+left: 1218px;
+top: 2132px;
+
+
+
+/* Screenshot_14-Photoroom 1 */
+
+position: absolute;
+width: 103px;
+height: 103px;
+left: 769px;
+top: 2132px;
+
+background: url(Screenshot_14-Photoroom.png);
+
+
+/* Screenshot_16-Photoroom 1 */
+
+position: absolute;
+width: 130px;
+height: 103px;
+left: 1191px;
+top: 2131px;
+
+background: url(Screenshot_16-Photoroom.png);
+
+
+/* Ellipse 40 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 24px;
+top: 2092px;
+
+background: #FFFFFF;
+border: 1px solid #4E79C9;
+
+
+/* ic:baseline-arrow-left */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 30px;
+top: 2098px;
+
+
+
+/* ic:baseline-arrow-left */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 1382px;
+top: 2100px;
+
+
+
+/* ic:baseline-arrow-left */
+
+position: absolute;
+height: 24px;
+left: -12.5%;
+right: 12.5%;
+top: -7px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 41.67%;
+top: 29.17%;
+bottom: 29.17%;
+
+background: #0B1B45;
+
+
+/* Vector */
+
+position: absolute;
+width: 5px;
+height: 10px;
+left: calc(50% - 5px/2 - 678.5px);
+top: 2105px;
+
+background: #0B1B45;
+
+
+/* Ellipse 40 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 1376px;
+top: 2092px;
+
+background: #FFFFFF;
+border: 1px solid #4E79C9;
+
+
+/* Vector */
+
+position: absolute;
+width: 5px;
+height: 10px;
+left: calc(50% - 5px/2 + 674.5px);
+top: 2105px;
+
+background: #0B1B45;
+transform: rotate(180deg);
+
+
+/* Rectangle 82 */
+
+position: absolute;
+width: 1274px;
+height: 397px;
+left: calc(50% - 1274px/2);
+top: 2401px;
+
+background: #031547;
+border-radius: 10px;
+
+
+/* Media (1) 1 */
+
+position: absolute;
+width: 715px;
+height: 339px;
+left: 634px;
+top: 2446px;
+
+background: url(Media (1).jpg);
+
+
+/* Frame 80 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 27px;
+
+position: absolute;
+width: 406px;
+height: 194.17px;
+left: calc(50% - 406px/2 - 351px);
+top: 2494px;
+
+
+
+/* Delivering Excellence Across The Globe */
+
+width: 334px;
+height: 84px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 42px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line 34 */
+
+width: 72.01px;
+height: 2.09px;
+
+border: 2px solid #FFFFFF;
+transform: rotate(-1.66deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* From local businesses to global brands. our solutions reach across continents. */
+
+width: 406px;
+height: 52px;
+
+font-family: 'DM Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 26px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 65 */
+
+position: absolute;
+width: 1439px;
+height: 352px;
+left: 1px;
+top: 2815px;
+
+background: #031B44;
+
+
+/* SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom 1 */
+
+position: absolute;
+width: 238px;
+height: 122.55px;
+left: calc(50% - 238px/2 - 587.5px);
+top: 76px;
+
+background: url(SHAYONA GLASS LOGO pdf (1)_page-0001-Photoroom.png);
+
+
+/* Rectangle 12 */
+
+position: absolute;
+width: 1429px;
+height: 40px;
+left: 0px;
+top: 315px;
+
+
+
+/* copyright© 2026. All Rights Reserved */
+
+position: absolute;
+width: 289px;
+left: 16px;
+top: 315px;
+bottom: 21px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 19px;
+
+color: #FFFFFF;
+
+
+
+/* Social: */
+
+position: absolute;
+width: 53px;
+height: 17px;
+left: 16px;
+top: 220px;
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 14.6346px;
+line-height: 17px;
+font-variant: all-small-caps;
+
+color: #FFFFFF;
+
+
+
+/* akar-icons:facebook-fill */
+
+position: absolute;
+width: 24px;
+height: 24px;
+right: 1319px;
+top: 218px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.89%;
+right: 89.36%;
+top: 61.93%;
+bottom: 31.03%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 11.18%;
+right: 87.13%;
+top: 61.93%;
+bottom: 31.25%;
+
+background: #FFFFFF;
+
+
+/* Company */
+
+position: absolute;
+width: 123px;
+height: 31px;
+left: 538px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+
+color: #FFFFFF;
+
+
+
+/* Services */
+
+position: absolute;
+width: 86px;
+height: 30px;
+left: 755px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* Contact */
+
+position: absolute;
+width: 83px;
+height: 30px;
+left: 1043px;
+top: 50px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+
+/* About Us Industries Contact Us */
+
+position: absolute;
+width: 129px;
+height: 137px;
+left: calc(50% - 129px/2 - 118px);
+top: calc(50% - 137px/2 - 14.5px);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Glass Coating Screen Printing Hot Stamp Printing Decal Application */
+
+position: absolute;
+width: 154px;
+height: 168px;
+left: calc(50% - 154px/2 + 117.5px);
+top: calc(50% - 168px/2);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* info@shayonaglass.com +91 98765 43210 Gujarat, India */
+
+position: absolute;
+width: 198px;
+height: 120px;
+left: 1051px;
+top: 100px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+
+color: #FFFFFF;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 29.58%;
+bottom: 65.35%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 42.82%;
+bottom: 52.11%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+height: 8px;
+left: 71.94%;
+right: 27.5%;
+top: calc(50% - 8px/2 + 32px);
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 71.59%;
+right: 27.15%;
+top: 56.9%;
+bottom: 38.03%;
+
+background: #FFFFFF;
+
+
+/* Line 13 */
+
+position: absolute;
+width: 1439px;
+height: 0px;
+left: 0px;
+top: 306px;
+
+border: 1px solid #4E79C9;
+transform: rotate(-0.04deg);
+
+
